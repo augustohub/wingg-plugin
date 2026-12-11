@@ -4,6 +4,8 @@ This is the Claude Code plugin for [Wingg](https://github.com/augustohub/wingg-r
 
 The plugin sends Claude Code's session events to Wingg. Its Agents tile then shows which sessions are running, which ones need you, and which ones are done.
 
+The plugin also hands the plan's limits to Wingg after each answer. This needs Claude Code 2.1.280 or later. No login, key or cookie is read.
+
 ## Install
 
 Run these two commands inside Claude Code:

@@ -1,5 +1,6 @@
 {
   "description": "Wingg: forwards session events to the Wingg app. Does nothing when the app is not installed.",
+  "modules": ["./usage.js"],
   "hooks": {
     "PermissionRequest": [{ "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/bin/wingg-hook-shim\"", "timeout": 86400 }] }],
     "SessionStart": [{ "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/bin/wingg-hook-shim\"", "timeout": 10 }] }],
