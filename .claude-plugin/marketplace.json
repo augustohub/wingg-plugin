@@ -8,7 +8,7 @@
     {
       "name": "wingg",
       "source": "./plugin",
-      "description": "Hooks for the Wingg macOS app: its Agents tile shows which Claude Code sessions need you, and its Usage tile shows the plan's limits."
+      "description": "Hooks for the Wingg macOS app: its Agents tile shows which Claude Code sessions need you, and its Agent limits tile shows the plan's limits."
     }
   ]
 }
